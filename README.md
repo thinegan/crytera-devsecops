@@ -271,7 +271,7 @@ Known limitations, outstanding findings, and incomplete integrations are documen
 The repository uses numbered directories to organize the four DevSecOps security domains in a consistent order.
 
 ```text
-homelab-devsecops/
+crytera-devsecops/
 │
 ├── .gitignore
 ├── README.md
